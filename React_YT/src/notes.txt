@@ -1,0 +1,5 @@
+hooks - special type of functions 
+
+a=0
+a=1
+a ki state change hue he 
